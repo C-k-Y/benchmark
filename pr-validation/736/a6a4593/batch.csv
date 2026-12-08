@@ -1,0 +1,27 @@
+Model Abbr,Dataset Abbr,Batch Size,Num Prompts,Task Status,Performance Parameters,Stage,Average,Min,Max,Median,P75,P90,P99,N
+nonstream-c1,probe,1,3,success,E2EL,total,569.9 ms,564.7 ms,578.1 ms,567.0 ms,572.5 ms,575.9 ms,577.9 ms,3
+nonstream-c1,probe,1,3,success,InputTokens,total,30.0,30.0,30.0,30.0,30.0,30.0,30.0,3
+nonstream-c1,probe,1,3,success,OutputTokens,total,29.0,29.0,29.0,29.0,29.0,29.0,29.0,3
+nonstream-c1,probe,1,3,success,OutputTokenThroughput,total,50.8897 token/s,50.1623 token/s,51.3573 token/s,51.1495 token/s,51.2534 token/s,51.3157 token/s,51.3531 token/s,3
+stream-c1,probe,1,3,success,E2EL,total,563.6 ms,562.4 ms,564.4 ms,564.0 ms,564.2 ms,564.3 ms,564.4 ms,3
+stream-c1,probe,1,3,success,TTFT,total,46.7 ms,45.9 ms,47.3 ms,46.9 ms,47.1 ms,47.3 ms,47.3 ms,3
+stream-c1,probe,1,3,success,InputTokens,total,30.0,30.0,30.0,30.0,30.0,30.0,30.0,3
+stream-c1,probe,1,3,success,OutputTokens,total,29.0,29.0,29.0,29.0,29.0,29.0,29.0,3
+stream-c1,probe,1,3,success,OutputTokenThroughput,total,51.4564 token/s,51.3811 token/s,51.5691 token/s,51.4189 token/s,51.494 token/s,51.5391 token/s,51.5661 token/s,3
+stream-c1,probe,1,3,success,PrefillTokenThroughput,total,642.235 token/s,633.5823 token/s,652.9798 token/s,640.1428 token/s,646.5613 token/s,650.4124 token/s,652.723 token/s,3
+nonstream-c2,probe,2,3,success,E2EL,total,661.0 ms,576.3 ms,712.6 ms,694.2 ms,703.4 ms,708.9 ms,712.2 ms,3
+nonstream-c2,probe,2,3,success,InputTokens,total,30.0,30.0,30.0,30.0,30.0,30.0,30.0,3
+nonstream-c2,probe,2,3,success,OutputTokens,total,29.0,29.0,29.0,29.0,29.0,29.0,29.0,3
+nonstream-c2,probe,2,3,success,OutputTokenThroughput,total,44.2645 token/s,40.6971 token/s,50.32 token/s,41.7763 token/s,46.0482 token/s,48.6113 token/s,50.1491 token/s,3
+stream-c2,probe,2,3,success,E2EL,total,653.2 ms,579.1 ms,699.5 ms,681.0 ms,690.2 ms,695.8 ms,699.1 ms,3
+stream-c2,probe,2,3,success,TTFT,total,63.7 ms,54.5 ms,76.6 ms,59.9 ms,68.2 ms,73.2 ms,76.2 ms,3
+stream-c2,probe,2,3,success,InputTokens,total,30.0,30.0,30.0,30.0,30.0,30.0,30.0,3
+stream-c2,probe,2,3,success,OutputTokens,total,29.0,29.0,29.0,29.0,29.0,29.0,29.0,3
+stream-c2,probe,2,3,success,OutputTokenThroughput,total,44.7084 token/s,41.4608 token/s,50.0808 token/s,42.5835 token/s,46.3322 token/s,48.5813 token/s,49.9308 token/s,3
+stream-c2,probe,2,3,success,PrefillTokenThroughput,total,481.0962 token/s,391.7644 token/s,550.5278 token/s,500.9965 token/s,525.7621 token/s,540.6215 token/s,549.5372 token/s,3
+
+Model Abbr,Dataset Abbr,Batch Size,Num Prompts,Task Status,Benchmark Duration,Total Requests,Failed Requests,Success Requests,Concurrency,Max Concurrency,Request Throughput,Total Input Tokens,Total Generated Tokens,Input Token Throughput,Output Token Throughput,Total Token Throughput
+nonstream-c1,probe,1,3,success,1710.3784 ms,3,0,3,0.9996,1,1.754 req/s,90,87,52.6199 token/s,50.8659 token/s,103.4859 token/s
+stream-c1,probe,1,3,success,1691.588 ms,3,0,3,0.9995,1,1.7735 req/s,90,87,53.2044 token/s,51.431 token/s,104.6354 token/s
+nonstream-c2,probe,2,3,success,1270.6906 ms,3,0,3,1.5606,2,2.3609 req/s,90,87,70.8276 token/s,68.4667 token/s,139.2943 token/s
+stream-c2,probe,2,3,success,1260.4528 ms,3,0,3,1.5546,2,2.3801 req/s,90,87,71.4029 token/s,69.0228 token/s,140.4257 token/s

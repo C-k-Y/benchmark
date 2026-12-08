@@ -1,0 +1,253 @@
+{
+  "stages": {
+    "nonstream-c1": {
+      "concurrency": 1,
+      "requests": 3,
+      "success": 3,
+      "http_status": [
+        200,
+        200,
+        200
+      ],
+      "request_window_ms": 1710.378420073539,
+      "requests_per_second": 1.7539978081990841,
+      "input_tokens": 90,
+      "output_tokens": 87,
+      "measurements": [
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": null,
+          "e2e_ms": 578.1232602894306,
+          "ttft_ms": null
+        },
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": null,
+          "e2e_ms": 566.9651897624135,
+          "ttft_ms": null
+        },
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": null,
+          "e2e_ms": 564.6717399358749,
+          "ttft_ms": null
+        }
+      ],
+      "e2e_mean_ms": 569.9200633292397,
+      "e2e_p50_ms": 566.9651897624135,
+      "e2e_p99_ms": 577.9000988788903,
+      "ttft_p50_ms": null,
+      "tpot_ms": null,
+      "itl_ms": null,
+      "output_tokens_per_second": 50.86593643777344
+    },
+    "stream-c1": {
+      "concurrency": 1,
+      "requests": 3,
+      "success": 3,
+      "http_status": [
+        200,
+        200,
+        200
+      ],
+      "request_window_ms": 1691.5880399756134,
+      "requests_per_second": 1.7734814441246873,
+      "input_tokens": 90,
+      "output_tokens": 87,
+      "measurements": [
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": 28,
+          "e2e_ms": 562.3520598746836,
+          "ttft_ms": 46.864539850503206
+        },
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": 28,
+          "e2e_ms": 564.40957961604,
+          "ttft_ms": 45.94322992488742
+        },
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": 28,
+          "e2e_ms": 563.9953501522541,
+          "ttft_ms": 47.349810134619474
+        }
+      ],
+      "e2e_mean_ms": 563.5856632143259,
+      "e2e_p50_ms": 563.9953501522541,
+      "e2e_p99_ms": 564.4012950267643,
+      "ttft_p50_ms": 46.864539850503206,
+      "tpot_ms": null,
+      "itl_ms": null,
+      "output_tokens_per_second": 51.43096187961593
+    },
+    "nonstream-c2": {
+      "concurrency": 2,
+      "requests": 3,
+      "success": 3,
+      "http_status": [
+        200,
+        200,
+        200
+      ],
+      "request_window_ms": 1270.6906497478485,
+      "requests_per_second": 2.360920811525063,
+      "input_tokens": 90,
+      "output_tokens": 87,
+      "measurements": [
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": null,
+          "e2e_ms": 694.1734999418259,
+          "ttft_ms": null
+        },
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": null,
+          "e2e_ms": 712.5812200829387,
+          "ttft_ms": null
+        },
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": null,
+          "e2e_ms": 576.3113298453391,
+          "ttft_ms": null
+        }
+      ],
+      "e2e_mean_ms": 661.0220166233679,
+      "e2e_p50_ms": 694.1734999418259,
+      "e2e_p99_ms": 712.2130656801164,
+      "ttft_p50_ms": null,
+      "tpot_ms": null,
+      "itl_ms": null,
+      "output_tokens_per_second": 68.46670353422682
+    },
+    "stream-c2": {
+      "concurrency": 2,
+      "requests": 3,
+      "success": 3,
+      "http_status": [
+        200,
+        200,
+        200
+      ],
+      "request_window_ms": 1260.4527999646962,
+      "requests_per_second": 2.380097057251193,
+      "input_tokens": 90,
+      "output_tokens": 87,
+      "measurements": [
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": 28,
+          "e2e_ms": 681.0144600458443,
+          "ttft_ms": 54.49315998703241
+        },
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": 28,
+          "e2e_ms": 699.4551098905504,
+          "ttft_ms": 76.57663989812136
+        },
+        {
+          "server_usage": [
+            30,
+            29
+          ],
+          "input_tokens": 30,
+          "output_tokens": 29,
+          "text_chars": 127,
+          "text_deltas": 28,
+          "e2e_ms": 579.0643799118698,
+          "ttft_ms": 59.88065991550684
+        }
+      ],
+      "e2e_mean_ms": 653.1779832827548,
+      "e2e_p50_ms": 681.0144600458443,
+      "e2e_p99_ms": 699.0862968936563,
+      "ttft_p50_ms": 59.88065991550684,
+      "tpot_ms": null,
+      "itl_ms": null,
+      "output_tokens_per_second": 69.0228146602846
+    }
+  },
+  "load_test": true,
+  "output_token_limit": 64,
+  "legacy_chat": {
+    "success": true,
+    "http_status": 200,
+    "text_chars": 149,
+    "e2e_ms": 4164.164919871837,
+    "input_output_tokens": [
+      30,
+      30
+    ]
+  },
+  "validation": "passed"
+}
